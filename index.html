@@ -90,7 +90,8 @@
         { "@id": "https://www.seungjojeong.net/exhibitions/hello-world/#exhibition" },
         { "@id": "https://www.seungjojeong.net/exhibitions/viva-exhibition/#exhibition" },
         { "@id": "https://www.threepainterprotocol.net/#exhibition" },
-        { "@id": "https://www.seungjojeong.net/exhibitions/247/#exhibition" }
+        { "@id": "https://www.seungjojeong.net/exhibitions/247/#exhibition" },
+        { "@id": "https://www.threepainterprotocol.net/panel-discussion/#event" }
       ],
       "sameAs": [
         "https://orcid.org/0000-0002-6633-8114",
@@ -341,6 +342,27 @@
         }
       },
       "url": "https://www.seungjojeong.net/exhibitions/247/"
+    },
+
+    {
+      "@type": "EducationEvent",
+      "@id": "https://www.threepainterprotocol.net/panel-discussion/#event",
+      "name": "Three Painter Protocol: A Panel Discussion",
+      "startDate": "2026-12-15T15:30:00+00:00",
+      "endDate": "2026-12-15T17:30:00+00:00",
+      "location": {
+        "@type": "Place",
+        "@id": "https://www.threepainterprotocol.net/panel-discussion/#gorvy-lecture-theatre",
+        "name": "Gorvy Lecture Theatre",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Dyson Building, 1 Hester Road",
+          "addressLocality": "London",
+          "postalCode": "SW11 4AY",
+          "addressCountry": "GB"
+        }
+      },
+      "url": "https://www.threepainterprotocol.net/panel-discussion/"
     }
 
   ]
@@ -396,6 +418,8 @@
   .shows .t { display: block; margin-top: 0.95rem; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 0.2em; }
   .shows a:hover .t { text-decoration-color: var(--ink); }
   .shows .m { display: block; font-size: 0.875rem; line-height: 1.5; color: var(--quiet); margin-top: 0.25rem; }
+  /* the next event: one line, in the style of the exhibition list */
+  .next .m { display: block; font-size: 0.875rem; line-height: 1.5; color: var(--quiet); margin-top: 0.25rem; }
 
   .links { list-style: none; margin: 0; padding: 0; max-width: var(--measure); }
   .links li { margin: 0 0 0.35rem; }
@@ -412,6 +436,10 @@
 
   <p>Born in 1977 in South Korea, Seungjo Jeong is an artist and researcher living and working in London, with a background in software engineering. He received a BFA from the School of the Art Institute of Chicago, USA (2015), and an MA in Painting from the Royal College of Art, UK (2017), where he also completed <a href="https://www.rca.ac.uk/research-innovation/research-degrees/research-students/seungjo-jeong/">his PhD in Arts and Humanities</a> (2025).</p>
   <p>Jeong currently lives and works in London where he has participated in numerous exhibitions including Bloomberg New Contemporaries at the Institute of Contemporary Arts, London (2016), John Moores Painting Prize at Walker Art Gallery as part of Liverpool Biennial (2018) and Contemporary British Painting Prize at Huddersfield Art Gallery (2022). Jeong was the recipient of New Contemporaries Studio Bursary in partnership with One Thoresby Street in Nottingham (2018) and the British Institution Awards for Students at the Royal Academy of Arts in London (2019).</p>
+
+  <h2>Upcoming</h2>
+  <p class="next"><a href="https://www.threepainterprotocol.net/panel-discussion/">Three Painter Protocol: A Panel Discussion</a>
+    <span class="m">With Jesse Ash, Rebecca Fortnum and Emma Cocker &middot; Gorvy Lecture Theatre, Royal College of Art, London &middot; 15 December 2026, 3.30&ndash;5.30pm</span></p>
 
   <h2>Exhibitions on this site</h2>
   <ul class="shows">
